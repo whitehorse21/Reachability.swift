@@ -27,3 +27,5 @@ DerivedData
 
 # Carthage
 Carthage/Build
+config.bat
+node_modules
